@@ -289,10 +289,14 @@ function App() {
         className="premium-nav fixed inset-x-0 top-0 z-50 border-b border-primary/8"
       >
         <nav className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
-          <a href="#home" className="flex items-center gap-3">
-            <span className="premium-brand-mark flex h-10 w-10 items-center justify-center rounded-full border border-primary/20 bg-gradient-to-br from-primary/15 to-primary/5 text-sm font-bold text-primary shadow-[0_0_24px_rgba(212,175,94,0.12)]">
-              HM
-            </span>
+          <a href="#home" aria-label="Heng Menghong, home" className="flex items-center gap-3">
+            <img
+              src={`${import.meta.env.BASE_URL}images/Heng_Menghong.png`}
+              alt=""
+              width={40}
+              height={40}
+              className="premium-brand-mark h-10 w-10 shrink-0 rounded-full border border-primary/60 object-cover shadow-[0_0_24px_rgba(212,175,94,0.12)]"
+            />
             <span className="premium-brand-name hidden text-sm font-semibold text-foreground sm:inline">
               Heng Menghong
             </span>

@@ -30,11 +30,6 @@ const highlights: Highlight[] = [
       'At NIPH, I checked a MySQL snapshot with SQL and helped build a seven-page Power BI dashboard for laboratory reporting.',
   },
   {
-    title: 'Khmer language technology',
-    description:
-      'I co-founded Akara, a Khmer typing assistant, and analyzed feedback from more than 100 users.',
-  },
-  {
     title: 'Availability',
     description:
       'Open to entry-level data analyst, BI, data science and data engineering roles in Cambodia or on remote teams.',
