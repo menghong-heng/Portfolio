@@ -25,19 +25,19 @@ type SocialLink = {
 
 const highlights: Highlight[] = [
   {
-    title: 'Current focus',
+    title: 'Public health reporting',
     description:
-      'Fourth-year Applied Mathematics and Statistics student focused on data science, machine learning, analytics, and applied AI.',
+      'At NIPH, I checked a MySQL snapshot with SQL and helped build a seven-page Power BI dashboard for laboratory reporting.',
   },
   {
-    title: 'Data portfolio',
+    title: 'Khmer language technology',
     description:
-      'ETL pipelines, data cleaning, exploratory analysis, feature engineering, BI-ready layers, NLP, and classification models.',
+      'I co-founded Akara, a Khmer typing assistant, and analyzed feedback from more than 100 users.',
   },
   {
     title: 'Availability',
     description:
-      'Open to data science, data analyst, and machine learning internship opportunities in Cambodia or remote-friendly teams.',
+      'Open to entry-level data analyst, BI, data science and data engineering roles in Cambodia or on remote teams.',
   },
 ]
 
@@ -155,9 +155,8 @@ export function GlassmorphismPortfolioBlock() {
                   transition={{ duration: 0.5, delay: 0.2 }}
                   className="premium-hero-copy max-w-2xl text-base leading-relaxed text-foreground/60 md:text-lg"
                 >
-                  Applied Mathematics & Statistics student specializing in
-                  end-to-end data science: Python, SQL, machine learning, NLP,
-                  ETL pipelines, and analytics-ready dashboards.
+                  I use SQL to check how data fits together, Python to
+                  automate data preparation and Power BI to build reports.
                 </motion.p>
               </div>
 
@@ -255,8 +254,8 @@ export function GlassmorphismPortfolioBlock() {
                     transition={{ duration: 0.5, delay: 0.3 }}
                     className="premium-profile-copy mt-4 max-w-sm text-sm leading-relaxed text-foreground/60"
                   >
-                    Fourth-year AMS student at ITC, specializing in data science,
-                    applied AI, analytics, NLP, and machine learning.
+                    Final-year Data Science student at the Institute of Technology
+                    of Cambodia in Phnom Penh.
                   </motion.p>
                 </div>
 

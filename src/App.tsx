@@ -36,34 +36,44 @@ const navItems = [
 const education = [
   {
     school: 'Institute of Technology of Cambodia',
-    program: 'Bachelor of Engineering, Applied Mathematics & Statistics',
-    meta: 'Year IV · Phnom Penh, Cambodia',
-    period: 'Feb 2023 - Present',
+    program: 'Bachelor of Engineering in Data Science',
+    meta: 'Final year · Phnom Penh, Cambodia',
+    period: 'Feb 2023 – Present',
   },
   {
     school: 'Royal University of Phnom Penh - IFL',
-    program: 'Bachelor\'s Degree, Department of English',
+    program: 'B.Ed. in TEFL',
     meta: 'Phnom Penh, Cambodia',
-    period: 'Feb 2024 - Present',
+    period: 'Feb 2024 – Present',
   },
 ]
 
 const experience = [
   {
-    role: 'Data Analyst & NLP Lead',
-    org: 'KeyEZ Team',
-    period: '2025 - Present',
+    role: 'Data Analyst Intern',
+    org: 'National Institute of Public Health (NIPH), Cambodia',
+    period: 'Aug – Nov 2026',
     points: [
-      'Co-founded KeyEZ, an AI-powered Khmer typing assistant for Romanized Khmer conversion, spelling correction, and grammar support.',
-      'Analyzed survey, interview, and user-feedback data to identify Khmer writing challenges.',
-      'Prepared Khmer text datasets and built feedback-analysis workflows to support NLP model improvement.',
-      'Achieved Top 10 Candidate at the Innovative Tech Challenge Season 3.',
+      'Used SQL to identify missing values, orphan records and inconsistent dates in a MySQL snapshot.',
+      'Compiled a 1,750-entry data dictionary covering 139 base tables, 5 views and 1,606 fields.',
+      'Co-developed a seven-page Power BI dashboard for laboratory reporting and checked model relationships against the MySQL schema.',
+      'Co-wrote a technical report describing the investigation, its limitations and proposed data quality controls.',
+    ],
+  },
+  {
+    role: 'Co-founder, Data Analyst & NLP Lead',
+    org: 'Akara (formerly KeyEZ)',
+    period: '2025 – Present',
+    points: [
+      'Co-founded a Khmer typing assistant that converts Romanized Khmer into Khmer script.',
+      'Prepared Khmer text datasets and analyzed survey responses, interviews and feedback from 100+ users to identify conversion errors.',
+      'Reached the top 10 with the team in Season 3 of the Innovative Tech Challenge.',
     ],
   },
   {
     role: 'Freelance Developer - Local Food Ordering System',
     org: 'Independent Project',
-    period: '2026 - Present',
+    period: '2026 – Present',
     points: [
       'Developed a small food ordering web application for a local client, covering menu browsing, order placement, and order-status tracking.',
       'Designed PostgreSQL data models for menus, tables, and orders to support reliable data storage and retrieval.',
@@ -73,64 +83,22 @@ const experience = [
 ]
 
 const skillGroups = [
-  {
-    title: 'Programming',
-    skills: ['Python', 'SQL', 'R', 'C', 'C++', 'LaTeX'],
-  },
-  {
-    title: 'Data Science & Analytics',
-    skills: [
-      'Pandas',
-      'NumPy',
-      'PySpark',
-      'Jupyter Notebook',
-      'Exploratory Data Analysis',
-      'Data Cleaning',
-      'Feature Engineering',
-    ],
-  },
-  {
-    title: 'Machine Learning & NLP',
-    skills: [
-      'Scikit-learn',
-      'PyTorch',
-      'Random Forest',
-      'Logistic Regression',
-      'TF-IDF',
-      'Sentiment Analysis',
-      'Text Classification',
-    ],
-  },
-  {
-    title: 'Data Engineering & BI',
-    skills: [
-      'PostgreSQL',
-      'MySQL',
-      'Oracle DB',
-      'Apache Kafka',
-      'SQLAlchemy',
-      'Power BI',
-      'Streamlit',
-    ],
-  },
-  {
-    title: 'Tools',
-    skills: ['Git', 'GitHub', 'Docker', 'Docker Compose', 'Railway', 'MLflow'],
-  },
-  {
-    title: 'Languages',
-    skills: ['Khmer - Native', 'English - Upper Intermediate'],
-  },
+  { title: 'Databases & SQL', skills: ['SQL', 'MySQL', 'PostgreSQL', 'DBeaver', 'Schema analysis', 'Data dictionaries'] },
+  { title: 'Business intelligence', skills: ['Power BI', 'Power Query', 'Excel PivotTables', 'Data modeling', 'Streamlit'] },
+  { title: 'Data engineering', skills: ['Python', 'ETL', 'PySpark', 'SQLAlchemy', 'Data quality checks'] },
+  { title: 'Analytics & NLP', skills: ['pandas', 'NumPy', 'scikit-learn', 'Logistic regression', 'TF-IDF', 'Sentiment analysis'] },
+  { title: 'Development tools', skills: ['Git', 'GitHub', 'Docker', 'Jupyter Notebook', 'MLflow'] },
+  { title: 'Languages', skills: ['Khmer (native)', 'English'] },
 ]
 
 const projects = [
   {
-    title: 'Job Market Analysis Pipeline - Cambodia',
+    title: 'Cambodia Job Market Analysis (Team Project)',
     period: '2026',
     stack:
       'Python, BeautifulSoup, Pandas, PostgreSQL, SQLAlchemy, Power BI, Docker, Jupyter Notebook',
     description:
-      'Built a local-first ETL pipeline scraping public job postings from 13 Cambodian job boards, targeting 12,000+ records. Cleaned job titles, salaries, locations, and skills, then designed Power BI-ready fact, dimension, and summary layers.',
+      'Our team collected 7,536 postings from 13 Cambodian job sites with a Python ETL pipeline. We standardized job titles and salaries, stored the data in PostgreSQL and used Power BI to compare demand across 19 job categories.',
     href: 'https://github.com/menghong-heng/job-market-analysis',
     tags: ['ETL', 'Power BI', 'Analytics'],
   },
@@ -157,7 +125,7 @@ const projects = [
     period: '2025',
     stack: 'Python, BeautifulSoup, Scikit-learn, TF-IDF, Logistic Regression, Streamlit',
     description:
-      'Scraped multi-star Trustpilot reviews across 6 e-commerce merchants, trained a TF-IDF + Logistic Regression sentiment classifier, serialized the model and vectorizer, and deployed a Streamlit prediction app.',
+      'I trained a three-class sentiment classifier using TF-IDF and logistic regression. It reached 77.7% accuracy and a weighted F1 score of 0.78 on 1,606 test reviews. I built a Streamlit app to classify new text.',
     href: 'https://github.com/menghong-heng/beautiful_soup_scrape',
     tags: ['NLP', 'Classification', 'Web Scraping'],
   },
@@ -212,10 +180,10 @@ const certificates = [
 ]
 
 const metrics = [
-  { value: '6+', label: 'End-to-end projects built' },
-  { value: '13', label: 'Data sources integrated' },
-  { value: '8', label: 'Stock tickers monitored' },
-  { value: 'Top 10', label: 'Innovation challenge result' },
+  { value: '1,750', label: 'Data dictionary entries at NIPH' },
+  { value: '7', label: 'Power BI report pages for the laboratory' },
+  { value: '7,536', label: 'Cambodian job postings analyzed' },
+  { value: 'Top 10', label: 'Innovative Tech Challenge, Season 3' },
 ]
 
 const awards = [
@@ -223,7 +191,7 @@ const awards = [
     title: 'Top 10 Candidate - Innovative Tech Challenge Season 3',
     period: '2025',
     description:
-      'Represented startup team KeyEZ in a nationwide university innovation competition, reaching the Top 10 out of all competing teams.',
+      'Our team presented Akara, then called KeyEZ, a typing assistant for people who write Khmer using the Latin alphabet.',
   },
 ]
 
@@ -384,14 +352,13 @@ function App() {
             >
               <Sparkles className="mb-5 h-7 w-7 text-primary/70" />
               <h2 className="section-title-display text-3xl text-foreground">
-                Building practical AI, data, and analytics solutions.
+                From database checks to dashboards
               </h2>
               <p className="mt-5 leading-relaxed text-foreground/55">
-                As a 4th-year Applied Mathematics and Statistics student at
-                ITC, I focus on practical data science — NLP, ETL pipelines,
-                BI dashboards, and machine learning systems that transform
-                raw data into actionable insights, clear visualizations,
-                and decision-support dashboards.
+                At NIPH, I traced how records in a MySQL database connect to
+                figures in a Power BI report. My team also studied hiring in
+                Cambodia, collecting job postings from 13 sites and comparing
+                the skills employers requested.
               </p>
             </motion.div>
 
@@ -425,7 +392,7 @@ function App() {
             <SectionHeader
               eyebrow="Education"
               title="Academic Background"
-              description="A mathematics and statistics foundation paired with communication training and project-based technical practice."
+              description="I study Data Science at ITC and English language teaching at the Institute of Foreign Languages."
             />
             <motion.div
               variants={staggerContainer}
@@ -484,7 +451,7 @@ function App() {
             <SectionHeader
               eyebrow="Experience"
               title="Professional Experience"
-              description="Applying data science, NLP, and engineering to real-world products and business problems."
+              description="My work spans laboratory reporting, Khmer language technology and a local ordering system."
             />
             <motion.div
               variants={staggerContainer}
@@ -498,7 +465,7 @@ function App() {
                   key={item.role}
                   variants={fadeUp}
                   whileHover={{ y: -4 }}
-                  className="premium-card rounded-3xl p-6 sm:p-8"
+                  className="premium-card rounded-3xl p-6 sm:p-8 lg:first:col-span-2"
                 >
                   <div className="mb-5 flex items-start justify-between gap-4">
                     <div>
@@ -536,7 +503,7 @@ function App() {
             <SectionHeader
               eyebrow="Skills"
               title="Technical Proficiencies"
-              description="A comprehensive data science stack covering programming, analytics, machine learning, NLP, data engineering, and BI."
+              description="Tools and methods I use to check data, build reports and train models."
             />
             <motion.div
               variants={staggerContainer}
@@ -580,7 +547,7 @@ function App() {
             <SectionHeader
               eyebrow="Projects"
               title="Selected Work"
-              description="End-to-end data science and analytics projects demonstrating pipeline design, machine learning, and dashboard development."
+              description="Explore the code behind my data pipelines, dashboards and machine learning projects."
             />
             <motion.div
               variants={staggerContainer}
@@ -781,7 +748,7 @@ function App() {
             <SectionHeader
               eyebrow="Recognition"
               title="Awards & Achievements"
-              description="Competitive recognition and community engagement in technology and STEM outreach."
+              description="Recognition for our Khmer typing assistant."
             />
             <motion.div
               variants={staggerContainer}
@@ -826,12 +793,11 @@ function App() {
                 Contact
               </Badge>
               <h2 className="section-title-display text-3xl text-foreground">
-                Have an internship, data project, or research opportunity?
+                Have a data role or project in mind?
               </h2>
               <p className="mt-4 leading-relaxed text-foreground/55">
-                I welcome inquiries regarding data science, analytics, NLP,
-                and machine learning opportunities. Send a message and I
-                will respond promptly.
+                I’m interested in entry-level roles in data analytics,
+                business intelligence, data engineering and data science.
               </p>
               <div className="mt-8 space-y-4 text-sm text-foreground/55">
                 <a
