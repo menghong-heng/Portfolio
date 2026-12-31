@@ -63,7 +63,7 @@ const experience = [
   {
     role: 'Co-founder, Data Analyst & NLP Lead',
     org: 'Akara (formerly KeyEZ)',
-    period: '2025 – Present',
+    period: '2025',
     points: [
       'Co-founded a Khmer typing assistant that converts Romanized Khmer into Khmer script.',
       'Prepared Khmer text datasets and analyzed survey responses, interviews and feedback from 100+ users to identify conversion errors.',
