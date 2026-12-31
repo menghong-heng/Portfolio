@@ -70,16 +70,6 @@ const experience = [
       'Reached the top 10 with the team in Season 3 of the Innovative Tech Challenge.',
     ],
   },
-  {
-    role: 'Freelance Developer - Local Food Ordering System',
-    org: 'Independent Project',
-    period: '2026 – Present',
-    points: [
-      'Developed a small food ordering web application for a local client, covering menu browsing, order placement, and order-status tracking.',
-      'Designed PostgreSQL data models for menus, tables, and orders to support reliable data storage and retrieval.',
-      'Managed deployment, documentation, and client handover for non-technical users.',
-    ],
-  },
 ]
 
 const skillGroups = [
@@ -128,16 +118,6 @@ const projects = [
       'I trained a three-class sentiment classifier using TF-IDF and logistic regression. It reached 77.7% accuracy and a weighted F1 score of 0.78 on 1,606 test reviews. I built a Streamlit app to classify new text.',
     href: 'https://github.com/menghong-heng/beautiful_soup_scrape',
     tags: ['NLP', 'Classification', 'Web Scraping'],
-  },
-  {
-    title: 'Mini Mart — Local Food Ordering System',
-    period: '2026',
-    stack:
-      'Python, FastAPI, PostgreSQL, SQLAlchemy, Docker',
-    description:
-      'Developed a small food-ordering web application for a local client, featuring menu browsing, order placement, and order-status tracking. Designed PostgreSQL data models for menus, tables, and orders to support reliable data storage and retrieval.',
-    href: 'https://github.com/menghong-heng/mini_mart',
-    tags: ['Full Stack', 'API', 'PostgreSQL'],
   },
   {
     title: 'TikTok Video Downloader',
@@ -455,7 +435,7 @@ function App() {
             <SectionHeader
               eyebrow="Experience"
               title="Professional Experience"
-              description="My work spans laboratory reporting, Khmer language technology and a local ordering system."
+              description="I worked on laboratory reporting at NIPH and Khmer text analysis at Akara."
             />
             <motion.div
               variants={staggerContainer}
@@ -469,7 +449,7 @@ function App() {
                   key={item.role}
                   variants={fadeUp}
                   whileHover={{ y: -4 }}
-                  className="premium-card rounded-3xl p-6 sm:p-8 lg:first:col-span-2"
+                  className="premium-card rounded-3xl p-6 sm:p-8"
                 >
                   <div className="mb-5 flex items-start justify-between gap-4">
                     <div>
@@ -613,7 +593,7 @@ function App() {
                 initial="hidden"
                 animate="visible"
                 variants={staggerContainer}
-                className="mt-5 grid gap-5 lg:grid-cols-2"
+                className="mt-5 grid gap-5 lg:grid-cols-2 lg:[&>article:only-child]:col-span-2"
               >
                 {projects.slice(4).map((project, index) => (
                   <motion.article
