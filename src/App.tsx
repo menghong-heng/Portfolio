@@ -42,7 +42,7 @@ const education = [
   },
   {
     school: 'Royal University of Phnom Penh - IFL',
-    program: 'B.Ed. in TEFL',
+    program: 'Bachelor of Education in Teaching English as a Foreign Language (TEFL)',
     meta: 'Phnom Penh, Cambodia',
     period: 'Feb 2024 – Present',
   },
@@ -73,61 +73,55 @@ const experience = [
 ]
 
 const skillGroups = [
-  { title: 'Databases & SQL', skills: ['SQL', 'MySQL', 'PostgreSQL', 'DBeaver', 'Schema analysis', 'Data dictionaries'] },
+  { title: 'Databases & SQL', skills: ['SQL', 'MySQL', 'PostgreSQL', 'SQLite', 'DBeaver', 'Schema analysis', 'Data dictionaries'] },
   { title: 'Business intelligence', skills: ['Power BI', 'Power Query', 'Excel PivotTables', 'Data modeling', 'Streamlit'] },
-  { title: 'Data engineering', skills: ['Python', 'ETL', 'PySpark', 'SQLAlchemy', 'Data quality checks'] },
-  { title: 'Analytics & NLP', skills: ['pandas', 'NumPy', 'scikit-learn', 'Logistic regression', 'TF-IDF', 'Sentiment analysis'] },
+  { title: 'Data engineering', skills: ['Python', 'R (coursework)', 'ETL', 'PySpark', 'SQLAlchemy', 'Data quality checks'] },
+  { title: 'Analytics & NLP', skills: ['pandas', 'NumPy', 'scikit-learn', 'Logistic regression', 'TF-IDF', 'RAG', 'Embeddings'] },
   { title: 'Development tools', skills: ['Git', 'GitHub', 'Docker', 'Jupyter Notebook', 'MLflow'] },
-  { title: 'Languages', skills: ['Khmer (native)', 'English'] },
+  { title: 'Languages', skills: ['Khmer (native)', 'English (advanced)'] },
 ]
 
+const featuredCount = 3
 const projects = [
   {
-    title: 'Cambodia Job Market Analysis (Team Project)',
+    title: 'Scientific Research Assistant',
     period: '2026',
-    stack:
-      'Python, BeautifulSoup, Pandas, PostgreSQL, SQLAlchemy, Power BI, Docker, Jupyter Notebook',
-    description:
-      'Our team collected 7,536 postings from 13 Cambodian job sites with a Python ETL pipeline. We standardized job titles and salaries, stored the data in PostgreSQL and used Power BI to compare demand across 19 job categories.',
-    href: 'https://github.com/menghong-heng/job-market-analysis',
-    tags: ['ETL', 'Power BI', 'Analytics'],
+    stack: 'Python, Streamlit, SQLite, BM25, BGE, MiniLM, Gemma, llama.cpp',
+    description: 'I built a retrieval-augmented generation app for scientific papers. It combines keyword and embedding search, reranks passages with MiniLM and checks each claim against the evidence. Readers can open the cited PDF page or compare two papers side by side.',
+    href: 'https://github.com/menghong-heng/research-assistant',
+    tags: ['NLP', 'RAG', 'Information retrieval'],
   },
   {
-    title: 'Real-Time Stock Market Pipeline & Forecasting Dashboard',
+    title: 'Stock Market Data Pipeline',
     period: '2026',
-    stack: 'Python, PySpark, PostgreSQL, FastAPI, Streamlit, MLflow, Plotly, Docker',
-    description:
-      'Built a stock-market data pipeline using Finnhub API, PySpark ETL, and PostgreSQL Bronze, Silver, and Gold data layers. Engineered price features for MLflow-tracked forecasting experiments and created a Streamlit dashboard for 8 major stocks.',
-    href: 'https://github.com/menghong-heng/Stock_Market_realtime',
-    tags: ['Data Engineering', 'Forecasting', 'Dashboard'],
+    stack: 'PySpark, PostgreSQL, MLflow, Streamlit',
+    description: 'I adapted our team’s pipeline and database schema for daily, weekly, monthly and yearly data. I tracked forecasting runs in MLflow and connected the dashboard to the warehouse. The demo can use projected history when market data is unavailable.',
+    href: 'https://github.com/menghong-heng/Stock_Market_realtime/tree/feature/multi-timeframe-ml',
+    tags: ['Team project', 'Forecasting'],
+  },
+  {
+    title: 'Cambodia Job Market Analysis',
+    period: '2026',
+    stack: 'Python, pandas, SQLAlchemy, PostgreSQL, Power BI',
+    description: 'I led the team, built a Python pipeline to parse salary ranges, standardize locations and classify jobs, and designed the PostgreSQL schema for our Power BI reports. The demo includes generated examples alongside scraped records.',
+    href: 'https://github.com/menghong-heng/job-market-analysis',
+    tags: ['Team project', 'Data analysis'],
+  },
+  {
+    title: 'Trustpilot Sentiment Classifier',
+    period: '2025',
+    stack: 'Python, BeautifulSoup, scikit-learn, Streamlit',
+    description: 'I trained a logistic regression model on TF-IDF features from reviews and built a Streamlit app that classifies new text as positive, neutral or negative.',
+    href: 'https://github.com/menghong-heng/beautiful_soup_scrape',
+    tags: ['NLP', 'Classification'],
   },
   {
     title: 'E-Commerce Sales Analysis',
     period: '2026',
-    stack: 'Python, Pandas, PySpark, MySQL, SQLAlchemy, Jupyter Notebook',
-    description:
-      'Loaded the Amazon Sale Report dataset into MySQL through a Python ETL notebook, handled cleaning and schema creation, then used PySpark and SQL-backed notebooks to analyze sales trends, order patterns, and category performance.',
+    stack: 'Python, pandas, MySQL, PySpark',
+    description: 'I loaded Amazon sales data into MySQL and used PySpark to compare order status, category performance and monthly sales across regions.',
     href: 'https://github.com/menghong-heng/E_Commerce_Analysis',
-    tags: ['EDA', 'SQL', 'PySpark'],
-  },
-  {
-    title: 'Trustpilot Sentiment Scraper & Classifier',
-    period: '2025',
-    stack: 'Python, BeautifulSoup, Scikit-learn, TF-IDF, Logistic Regression, Streamlit',
-    description:
-      'I trained a three-class sentiment classifier using TF-IDF and logistic regression. It reached 77.7% accuracy and a weighted F1 score of 0.78 on 1,606 test reviews. I built a Streamlit app to classify new text.',
-    href: 'https://github.com/menghong-heng/beautiful_soup_scrape',
-    tags: ['NLP', 'Classification', 'Web Scraping'],
-  },
-  {
-    title: 'TikTok Video Downloader',
-    period: '2025',
-    stack:
-      'Python, Requests, Web Scraping',
-    description:
-      'Built a lightweight Python tool for downloading TikTok videos without watermarks. Handles URL parsing, video extraction via API endpoints, and saves files locally with clean filenames.',
-    href: 'https://github.com/menghong-heng/tiktok_downloader',
-    tags: ['Python', 'Automation', 'Scripting'],
+    tags: ['SQL', 'Sales analysis'],
   },
 ]
 
@@ -148,7 +142,7 @@ const certificates = [
     href: 'https://drive.google.com/file/d/1vSFlay5Xc5pWYW5c7fFnwiGtrkYEh5ma/view?usp=sharing',
   },
   {
-    title: 'Certified LLM Security Professional (CLLM SP)',
+    title: 'Certified LLM Security Professional (CLLMSP)',
     detail: 'Red Team Leaders',
     href: 'https://drive.google.com/file/d/1kPWPl51MJAstgMBe7Nzeo6QJL9Zyx_ke/view?usp=sharing',
   },
@@ -162,7 +156,7 @@ const certificates = [
 const metrics = [
   { value: '1,750', label: 'Data dictionary entries at NIPH' },
   { value: '7', label: 'Power BI report pages for the laboratory' },
-  { value: '7,536', label: 'Cambodian job postings analyzed' },
+  { value: '100+', label: 'Users whose feedback I analyzed for a Khmer typing assistant' },
   { value: 'Top 10', label: 'Innovative Tech Challenge, Season 3' },
 ]
 
@@ -336,13 +330,13 @@ function App() {
             >
               <Sparkles className="mb-5 h-7 w-7 text-primary/70" />
               <h2 className="section-title-display text-3xl text-foreground">
-                From database checks to dashboards
+                Data analysis and applied AI
               </h2>
               <p className="mt-5 leading-relaxed text-foreground/55">
-                At NIPH, I traced how records in a MySQL database connect to
-                figures in a Power BI report. My team also studied hiring in
-                Cambodia, collecting job postings from 13 sites and comparing
-                the skills employers requested.
+                At Cambodia’s National Institute of Public Health, I used SQL to
+                check laboratory data and helped build a Power BI dashboard.
+                I also led a team project modeling Cambodian job listings and
+                built a research assistant that links answers to pages in scientific papers.
               </p>
             </motion.div>
 
@@ -486,7 +480,7 @@ function App() {
           <div className="mx-auto max-w-6xl">
             <SectionHeader
               eyebrow="Skills"
-              title="Technical Proficiencies"
+              title="Technical Skills"
               description="Tools and methods I use to check data, build reports and train models."
             />
             <motion.div
@@ -530,7 +524,7 @@ function App() {
           <div className="mx-auto max-w-6xl">
             <SectionHeader
               eyebrow="Projects"
-              title="Selected Work"
+              title="Selected Projects"
               description="Explore the code behind my data pipelines, dashboards and machine learning projects."
             />
             <motion.div
@@ -540,111 +534,42 @@ function App() {
               viewport={{ once: true, amount: 0.16 }}
               className="grid gap-5 lg:grid-cols-2"
             >
-              {projects.slice(0, 4).map((project, index) => (
+              {projects.slice(0, showAllProjects ? projects.length : featuredCount).map((project) => (
                 <motion.article
                   key={project.title}
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true, amount: 0.1 }}
                   variants={fadeUp}
-                  whileHover={{ y: -5, scale: 1.005 }}
-                  className="premium-card group relative rounded-3xl p-6 transition"
+                  whileHover={{ y: -4 }}
+                  className="premium-card group relative flex flex-col rounded-3xl p-6 transition lg:first:col-span-2"
                 >
-                  {/* Project number */}
-                  <span className="project-number">
-                    {String(index + 1).padStart(2, '0')}
-                  </span>
-
-                  <div className="mb-4 flex flex-wrap gap-2">
+                  <div className="mb-4 flex flex-wrap items-center gap-2">
                     {project.tags.map((tag) => (
-                      <Badge key={tag} variant="outline">
-                        {tag}
-                      </Badge>
+                      <Badge key={tag} variant="outline">{tag}</Badge>
                     ))}
+                    <span className="ml-auto text-sm text-foreground/60">{project.period}</span>
                   </div>
-                  <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
-                    <h3 className="text-xl font-semibold text-foreground">
-                      {project.title}
-                    </h3>
-                    <span className="text-sm text-foreground/40">
-                      {project.period}
-                    </span>
-                  </div>
-                  <p className="premium-tech mt-2 text-sm text-primary/60">
-                    {project.stack}
-                  </p>
+                  <h3 className="text-xl font-semibold text-foreground">{project.title}</h3>
+                  <p className="premium-tech mt-2 text-sm text-primary/80">{project.stack}</p>
                   <div className="premium-divider-wide my-4" />
-                  <p className="leading-relaxed text-foreground/60">
-                    {project.description}
-                  </p>
+                  <p className="mb-6 max-w-4xl leading-relaxed text-foreground/75">{project.description}</p>
                   <a
                     href={project.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-foreground/70 transition group-hover:text-primary"
+                    aria-label={`View ${project.title} on GitHub`}
+                    className="mt-auto inline-flex w-fit items-center gap-2 text-sm font-semibold text-primary hover:underline"
                   >
-                    View repository
+                    {project.href.includes('/tree/feature/') ? 'View my feature branch' : 'View repository'}
                     <ArrowUpRight className="h-4 w-4" />
                   </a>
                 </motion.article>
               ))}
             </motion.div>
 
-            {/* Extra projects revealed by "View More" */}
-            {showAllProjects && (
-              <motion.div
-                initial="hidden"
-                animate="visible"
-                variants={staggerContainer}
-                className="mt-5 grid gap-5 lg:grid-cols-2 lg:[&>article:only-child]:col-span-2"
-              >
-                {projects.slice(4).map((project, index) => (
-                  <motion.article
-                    key={project.title}
-                    variants={fadeUp}
-                    whileHover={{ y: -5, scale: 1.005 }}
-                    className="premium-card group relative rounded-3xl p-6 transition"
-                  >
-                    {/* Project number */}
-                    <span className="project-number">
-                      {String(index + 5).padStart(2, '0')}
-                    </span>
-
-                    <div className="mb-4 flex flex-wrap gap-2">
-                      {project.tags.map((tag) => (
-                        <Badge key={tag} variant="outline">
-                          {tag}
-                        </Badge>
-                      ))}
-                    </div>
-                    <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
-                      <h3 className="text-xl font-semibold text-foreground">
-                        {project.title}
-                      </h3>
-                      <span className="text-sm text-foreground/40">
-                        {project.period}
-                      </span>
-                    </div>
-                    <p className="premium-tech mt-2 text-sm text-primary/60">
-                      {project.stack}
-                    </p>
-                    <div className="premium-divider-wide my-4" />
-                    <p className="leading-relaxed text-foreground/60">
-                      {project.description}
-                    </p>
-                    <a
-                      href={project.href}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-foreground/70 transition group-hover:text-primary"
-                    >
-                      View repository
-                      <ArrowUpRight className="h-4 w-4" />
-                    </a>
-                  </motion.article>
-                ))}
-              </motion.div>
-            )}
-
             {/* View More / Show Less toggle */}
-            {projects.length > 4 && (
+            {projects.length > featuredCount && (
               <motion.div
                 initial={{ opacity: 0 }}
                 whileInView={{ opacity: 1 }}
@@ -652,6 +577,7 @@ function App() {
                 className="mt-10 flex justify-center"
               >
                 <button
+                  aria-expanded={showAllProjects}
                   onClick={() => setShowAllProjects((prev) => !prev)}
                   className="group inline-flex items-center gap-2.5 rounded-full border border-primary/15 bg-primary/5 px-7 py-3 text-sm font-semibold text-foreground/70 transition-all hover:border-primary/30 hover:bg-primary/10 hover:text-foreground hover:shadow-[0_0_24px_rgba(212,175,94,0.1)]"
                 >

@@ -130,9 +130,9 @@ export function GlassmorphismPortfolioBlock() {
                   transition={{ duration: 0.5, delay: 0.1 }}
                   className="premium-hero-title max-w-3xl text-4xl font-semibold text-foreground sm:text-5xl lg:text-6xl"
                 >
-                  Transforming complex data into{' '}
+                  Data pipelines, dashboards and{' '}
                   <span className="premium-display-accent text-primary/80">
-                    actionable intelligence.
+                    applied AI.
                   </span>
                 </motion.h1>
                 <motion.div
@@ -150,8 +150,8 @@ export function GlassmorphismPortfolioBlock() {
                   transition={{ duration: 0.5, delay: 0.2 }}
                   className="premium-hero-copy max-w-2xl text-base leading-relaxed text-foreground/60 md:text-lg"
                 >
-                  I use SQL to check how data fits together, Python to
-                  automate data preparation and Power BI to build reports.
+                  I’m a final-year Data Science student in Phnom Penh. I use SQL,
+                  Python and Power BI to analyze data and build reporting tools.
                 </motion.p>
               </div>
 
