@@ -81,13 +81,13 @@ const skillGroups = [
   { title: 'Languages', skills: ['Khmer (native)', 'English (advanced)'] },
 ]
 
-const featuredCount = 3
+const featuredCount = 4
 const projects = [
   {
     title: 'Scientific Research Assistant',
     period: '2026',
-    stack: 'Python, Streamlit, SQLite, BM25, BGE, MiniLM, Gemma, llama.cpp',
-    description: 'I built a retrieval-augmented generation app for scientific papers. It combines keyword and embedding search, reranks passages with MiniLM and checks each claim against the evidence. Readers can open the cited PDF page or compare two papers side by side.',
+    stack: 'Python, Streamlit, SQLite, BM25, BGE, MiniLM, Gemma, llama.cpp, Docker Compose',
+    description: 'I built a research assistant that answers questions about scientific papers and links claims to the cited PDF pages. Docker Compose runs the Streamlit app and Gemma locally with NVIDIA GPU acceleration. The demo includes a paper and a sample question.',
     href: 'https://github.com/menghong-heng/research-assistant',
     tags: ['NLP', 'RAG', 'Information retrieval'],
   },
@@ -106,6 +106,14 @@ const projects = [
     description: 'I led the team, built a Python pipeline to parse salary ranges, standardize locations and classify jobs, and designed the PostgreSQL schema for our Power BI reports. The demo includes generated examples alongside scraped records.',
     href: 'https://github.com/menghong-heng/job-market-analysis',
     tags: ['Team project', 'Data analysis'],
+  },
+  {
+    title: 'Khmer Text-to-Speech',
+    period: '2026',
+    stack: 'Python, Spark-TTS 0.5B, Qwen2, BiCodec',
+    description: 'I fine-tuned the Qwen2 language model in Spark-TTS for Khmer speech synthesis over 1,500 steps in three stages. I kept the BiCodec speech codec frozen. The repository includes Khmer transcripts, audio samples and training records.',
+    href: 'https://github.com/menghong-heng/khmer-spark-tts',
+    tags: ['Speech synthesis', 'Fine-tuning'],
   },
   {
     title: 'Trustpilot Sentiment Classifier',
